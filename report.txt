@@ -1,0 +1,37 @@
+ Game playing AI agent
+
+	1. Files submitted
+		a. Ai.py 
+		b. Report.txt (this file)
+
+	AI.py :-
+
+	Functions implemented :-
+
+	1. Next_board
+		a. The goal of this function is to find the next state from current state if the given action has been made.
+		b. It is the updated version of update_board used in utils.py provided in starters code. 
+	2. Set_weight
+		a. setting the weight matrix according the diffrence from the centre as the moves around centre are more benefitial.
+		b. the gaps are taken in range of 1 at corner to 1.2 at centre.
+	3. Cutoff_test
+		a. It checks that whether the state we are at is a terminal state or not.
+		b. It is used to cutoff the search process and return the best action as further depths are not possible.
+	4. Eval_fn
+		a. It is used as heuristics to determine the potential of a move by checking the scores that can be made possible using it.
+		b. the factor of giving preferences to central moves is taking into account with the help of weight matrix set in self class.
+	5. Get_intelligent_move
+		a. It is the adversarial bot to be played against other bots. 
+		b. It is designed on the alpha-beta search with pruning.
+		c. it has 2 states max_value and min_value around which the state board bounces till the terminal state is reached.
+	6. Get_expectimax_move
+		a. It is the expectimax bot to be played against the random bot.
+		b. It is a standard example of expectimax with max_value and chance_node as the states which bounce of each other till the depth is reached or the state is a terminal one.
+		c. It takes into account that every move is of equal probability for the random bot.
+
+
+
+
+
+
+
